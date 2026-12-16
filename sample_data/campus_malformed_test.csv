@@ -1,0 +1,4 @@
+building_id,timestamp,consumption_kwh,temperature_c
+2,2026-12-16T21:30:00Z,-45.2,22.8
+99,not-a-valid-timestamp,180.0,23.1
+4,2026-12-16T22:00:00Z,abc,22.5

@@ -1,0 +1,50 @@
+# Infriqa Deployment & Architecture Metadata for CampusMind AI
+# Reference topology for Infriqa Managed (Azure Container Apps via root Dockerfile)
+
+version: 1
+project: campusmind-ai
+description: Autonomous Campus Energy Anomaly Investigation & Maintenance Platform
+
+services:
+  - name: campusmind-app
+    type: web
+    runtime: docker
+    dockerfile: ./Dockerfile
+    port: 8080
+    healthcheck:
+      path: /healthz
+      readiness_path: /api/health
+      interval_seconds: 30
+    env:
+      - key: PORT
+        value: "8080"
+      - key: NODE_ENV
+        value: "production"
+      - key: ENVIRONMENT
+        value: "production"
+      - key: DATABASE_URL
+        from_managed_postgres: true
+        optional_fallback: sqlite:///./data/campusmind.db
+      - key: SEED_ON_STARTUP
+        value: "true"
+      - key: SEED_DAYS
+        value: "30"
+      - key: CORS_ORIGINS
+        value: "*"
+      - key: LLM_API_KEY
+        secret: true
+        optional: true
+      - key: LLM_BASE_URL
+        value: "https://api.openai.com/v1"
+        optional: true
+      - key: LLM_MODEL
+        value: "gpt-4o-mini"
+        optional: true
+      - key: LLM_DISABLED
+        value: "false"
+
+data_stores:
+  - name: campusmind-postgres
+    engine: postgresql
+    version: "16"
+    note: Injects DATABASE_URL automatically when attached; gracefully falls back to local SQLite otherwise.

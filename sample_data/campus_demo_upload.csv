@@ -1,0 +1,15 @@
+building_id,building_name,timestamp,consumption_kwh,temperature_c,occupancy_est,source
+2,CS Block,2026-12-16T10:00:00Z,184.2,25.1,610,synthetic_demo_csv
+2,CS Block,2026-12-16T11:00:00Z,198.6,26.4,720,synthetic_demo_csv
+2,CS Block,2026-12-16T12:00:00Z,207.4,27.5,760,synthetic_demo_csv
+2,CS Block,2026-12-16T13:00:00Z,214.1,28.6,790,synthetic_demo_csv
+2,CS Block,2026-12-16T14:00:00Z,218.8,29.0,810,synthetic_demo_csv
+2,CS Block,2026-12-16T15:00:00Z,205.3,28.4,740,synthetic_demo_csv
+2,CS Block,2026-12-16T16:00:00Z,191.0,27.2,650,synthetic_demo_csv
+2,CS Block,2026-12-16T17:00:00Z,174.5,26.1,520,synthetic_demo_csv
+2,CS Block,2026-12-16T18:00:00Z,152.3,25.0,390,synthetic_demo_csv
+2,CS Block,2026-12-16T19:00:00Z,134.8,24.1,240,synthetic_demo_csv
+2,CS Block,2026-12-16T20:00:00Z,192.0,23.4,95,synthetic_demo_csv
+2,CS Block,2026-12-16T21:30:00Z,240.0,22.8,42,synthetic_demo_csv
+1,Academic Block,2026-12-16T21:00:00Z,74.2,22.8,20,synthetic_demo_csv
+4,Library,2026-12-16T21:00:00Z,112.4,22.8,340,synthetic_demo_csv

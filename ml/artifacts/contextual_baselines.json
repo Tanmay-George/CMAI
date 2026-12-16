@@ -1,0 +1,1682 @@
+{
+  "1:0:0": {
+    "mean_kwh": 75.17,
+    "median_kwh": 75.09,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 52
+  },
+  "1:0:1": {
+    "mean_kwh": 75.84,
+    "median_kwh": 75.57,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 52
+  },
+  "1:0:2": {
+    "mean_kwh": 75.21,
+    "median_kwh": 75.34,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 52
+  },
+  "1:0:3": {
+    "mean_kwh": 75.58,
+    "median_kwh": 75.12,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 52
+  },
+  "1:0:4": {
+    "mean_kwh": 75.1,
+    "median_kwh": 75.53,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 51
+  },
+  "1:0:5": {
+    "mean_kwh": 75.4,
+    "median_kwh": 75.78,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 51
+  },
+  "1:0:6": {
+    "mean_kwh": 75.87,
+    "median_kwh": 75.97,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 51
+  },
+  "1:0:7": {
+    "mean_kwh": 75.39,
+    "median_kwh": 75.82,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 51
+  },
+  "1:0:8": {
+    "mean_kwh": 134.05,
+    "median_kwh": 133.39,
+    "std_kwh": 7.37,
+    "iqr_kwh": 6.36,
+    "sample_count": 51
+  },
+  "1:0:9": {
+    "mean_kwh": 155.13,
+    "median_kwh": 155.61,
+    "std_kwh": 8.53,
+    "iqr_kwh": 8.1,
+    "sample_count": 51
+  },
+  "1:0:10": {
+    "mean_kwh": 172.28,
+    "median_kwh": 172.54,
+    "std_kwh": 9.48,
+    "iqr_kwh": 6.21,
+    "sample_count": 51
+  },
+  "1:0:11": {
+    "mean_kwh": 187.68,
+    "median_kwh": 187.86,
+    "std_kwh": 10.32,
+    "iqr_kwh": 8.71,
+    "sample_count": 51
+  },
+  "1:0:12": {
+    "mean_kwh": 202.91,
+    "median_kwh": 202.25,
+    "std_kwh": 11.16,
+    "iqr_kwh": 8.95,
+    "sample_count": 51
+  },
+  "1:0:13": {
+    "mean_kwh": 212.79,
+    "median_kwh": 211.92,
+    "std_kwh": 11.7,
+    "iqr_kwh": 12.68,
+    "sample_count": 51
+  },
+  "1:0:14": {
+    "mean_kwh": 213.43,
+    "median_kwh": 213.89,
+    "std_kwh": 11.74,
+    "iqr_kwh": 11.27,
+    "sample_count": 51
+  },
+  "1:0:15": {
+    "mean_kwh": 208.04,
+    "median_kwh": 208.13,
+    "std_kwh": 11.44,
+    "iqr_kwh": 7.46,
+    "sample_count": 51
+  },
+  "1:0:16": {
+    "mean_kwh": 196.3,
+    "median_kwh": 196.03,
+    "std_kwh": 10.8,
+    "iqr_kwh": 7.97,
+    "sample_count": 51
+  },
+  "1:0:17": {
+    "mean_kwh": 179.62,
+    "median_kwh": 179.66,
+    "std_kwh": 9.88,
+    "iqr_kwh": 7.21,
+    "sample_count": 51
+  },
+  "1:0:18": {
+    "mean_kwh": 93.88,
+    "median_kwh": 93.84,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 52
+  },
+  "1:0:19": {
+    "mean_kwh": 80.83,
+    "median_kwh": 80.34,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 52
+  },
+  "1:0:20": {
+    "mean_kwh": 76.55,
+    "median_kwh": 76.95,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 52
+  },
+  "1:0:21": {
+    "mean_kwh": 75.68,
+    "median_kwh": 75.59,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 52
+  },
+  "1:0:22": {
+    "mean_kwh": 76.35,
+    "median_kwh": 76.64,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 52
+  },
+  "1:0:23": {
+    "mean_kwh": 75.57,
+    "median_kwh": 75.95,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 52
+  },
+  "1:1:0": {
+    "mean_kwh": 75.28,
+    "median_kwh": 75.19,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 22
+  },
+  "1:1:1": {
+    "mean_kwh": 75.11,
+    "median_kwh": 75.81,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 22
+  },
+  "1:1:2": {
+    "mean_kwh": 76.19,
+    "median_kwh": 76.11,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 22
+  },
+  "1:1:3": {
+    "mean_kwh": 75.99,
+    "median_kwh": 76.27,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 22
+  },
+  "1:1:4": {
+    "mean_kwh": 75.76,
+    "median_kwh": 75.96,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 22
+  },
+  "1:1:5": {
+    "mean_kwh": 75.42,
+    "median_kwh": 76.0,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 22
+  },
+  "1:1:6": {
+    "mean_kwh": 74.9,
+    "median_kwh": 74.13,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 22
+  },
+  "1:1:7": {
+    "mean_kwh": 75.83,
+    "median_kwh": 76.3,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 22
+  },
+  "1:1:8": {
+    "mean_kwh": 76.67,
+    "median_kwh": 76.5,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 22
+  },
+  "1:1:9": {
+    "mean_kwh": 95.03,
+    "median_kwh": 94.35,
+    "std_kwh": 17.24,
+    "iqr_kwh": 33.73,
+    "sample_count": 22
+  },
+  "1:1:10": {
+    "mean_kwh": 103.08,
+    "median_kwh": 102.76,
+    "std_kwh": 24.38,
+    "iqr_kwh": 45.83,
+    "sample_count": 22
+  },
+  "1:1:11": {
+    "mean_kwh": 110.64,
+    "median_kwh": 106.88,
+    "std_kwh": 28.72,
+    "iqr_kwh": 56.0,
+    "sample_count": 22
+  },
+  "1:1:12": {
+    "mean_kwh": 115.51,
+    "median_kwh": 113.98,
+    "std_kwh": 32.31,
+    "iqr_kwh": 60.61,
+    "sample_count": 22
+  },
+  "1:1:13": {
+    "mean_kwh": 88.98,
+    "median_kwh": 87.92,
+    "std_kwh": 6.5,
+    "iqr_kwh": 6.56,
+    "sample_count": 22
+  },
+  "1:1:14": {
+    "mean_kwh": 86.05,
+    "median_kwh": 85.44,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.71,
+    "sample_count": 22
+  },
+  "1:1:15": {
+    "mean_kwh": 84.81,
+    "median_kwh": 83.89,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 22
+  },
+  "1:1:16": {
+    "mean_kwh": 83.98,
+    "median_kwh": 84.98,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 22
+  },
+  "1:1:17": {
+    "mean_kwh": 82.05,
+    "median_kwh": 81.69,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 22
+  },
+  "1:1:18": {
+    "mean_kwh": 81.03,
+    "median_kwh": 81.15,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.08,
+    "sample_count": 22
+  },
+  "1:1:19": {
+    "mean_kwh": 78.48,
+    "median_kwh": 77.71,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 22
+  },
+  "1:1:20": {
+    "mean_kwh": 76.87,
+    "median_kwh": 76.59,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 22
+  },
+  "1:1:21": {
+    "mean_kwh": 75.41,
+    "median_kwh": 75.11,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 22
+  },
+  "1:1:22": {
+    "mean_kwh": 76.08,
+    "median_kwh": 76.28,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 22
+  },
+  "1:1:23": {
+    "mean_kwh": 75.95,
+    "median_kwh": 75.9,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 22
+  },
+  "2:0:0": {
+    "mean_kwh": 96.64,
+    "median_kwh": 96.66,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 52
+  },
+  "2:0:1": {
+    "mean_kwh": 97.31,
+    "median_kwh": 97.91,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 52
+  },
+  "2:0:2": {
+    "mean_kwh": 97.36,
+    "median_kwh": 97.36,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 52
+  },
+  "2:0:3": {
+    "mean_kwh": 96.9,
+    "median_kwh": 96.83,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 52
+  },
+  "2:0:4": {
+    "mean_kwh": 96.96,
+    "median_kwh": 96.95,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 51
+  },
+  "2:0:5": {
+    "mean_kwh": 97.12,
+    "median_kwh": 97.06,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 51
+  },
+  "2:0:6": {
+    "mean_kwh": 96.83,
+    "median_kwh": 96.89,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 51
+  },
+  "2:0:7": {
+    "mean_kwh": 96.49,
+    "median_kwh": 96.43,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 51
+  },
+  "2:0:8": {
+    "mean_kwh": 160.87,
+    "median_kwh": 160.12,
+    "std_kwh": 8.85,
+    "iqr_kwh": 10.12,
+    "sample_count": 51
+  },
+  "2:0:9": {
+    "mean_kwh": 180.11,
+    "median_kwh": 179.14,
+    "std_kwh": 9.91,
+    "iqr_kwh": 6.91,
+    "sample_count": 51
+  },
+  "2:0:10": {
+    "mean_kwh": 193.93,
+    "median_kwh": 193.69,
+    "std_kwh": 10.67,
+    "iqr_kwh": 5.74,
+    "sample_count": 51
+  },
+  "2:0:11": {
+    "mean_kwh": 207.96,
+    "median_kwh": 208.34,
+    "std_kwh": 11.44,
+    "iqr_kwh": 9.03,
+    "sample_count": 51
+  },
+  "2:0:12": {
+    "mean_kwh": 218.66,
+    "median_kwh": 219.48,
+    "std_kwh": 12.03,
+    "iqr_kwh": 8.76,
+    "sample_count": 51
+  },
+  "2:0:13": {
+    "mean_kwh": 226.51,
+    "median_kwh": 225.88,
+    "std_kwh": 12.46,
+    "iqr_kwh": 7.0,
+    "sample_count": 51
+  },
+  "2:0:14": {
+    "mean_kwh": 230.36,
+    "median_kwh": 229.51,
+    "std_kwh": 12.67,
+    "iqr_kwh": 5.41,
+    "sample_count": 51
+  },
+  "2:0:15": {
+    "mean_kwh": 230.01,
+    "median_kwh": 230.06,
+    "std_kwh": 12.65,
+    "iqr_kwh": 8.99,
+    "sample_count": 51
+  },
+  "2:0:16": {
+    "mean_kwh": 223.55,
+    "median_kwh": 223.85,
+    "std_kwh": 12.3,
+    "iqr_kwh": 12.22,
+    "sample_count": 51
+  },
+  "2:0:17": {
+    "mean_kwh": 210.88,
+    "median_kwh": 210.35,
+    "std_kwh": 11.6,
+    "iqr_kwh": 8.29,
+    "sample_count": 51
+  },
+  "2:0:18": {
+    "mean_kwh": 197.42,
+    "median_kwh": 196.59,
+    "std_kwh": 10.86,
+    "iqr_kwh": 7.78,
+    "sample_count": 52
+  },
+  "2:0:19": {
+    "mean_kwh": 184.99,
+    "median_kwh": 184.94,
+    "std_kwh": 10.17,
+    "iqr_kwh": 6.48,
+    "sample_count": 52
+  },
+  "2:0:20": {
+    "mean_kwh": 114.27,
+    "median_kwh": 114.59,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 52
+  },
+  "2:0:21": {
+    "mean_kwh": 103.4,
+    "median_kwh": 104.0,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 52
+  },
+  "2:0:22": {
+    "mean_kwh": 101.69,
+    "median_kwh": 101.8,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 52
+  },
+  "2:0:23": {
+    "mean_kwh": 97.5,
+    "median_kwh": 96.98,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 52
+  },
+  "2:1:0": {
+    "mean_kwh": 96.83,
+    "median_kwh": 96.7,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 22
+  },
+  "2:1:1": {
+    "mean_kwh": 97.2,
+    "median_kwh": 96.93,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 22
+  },
+  "2:1:2": {
+    "mean_kwh": 96.08,
+    "median_kwh": 95.69,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 22
+  },
+  "2:1:3": {
+    "mean_kwh": 96.21,
+    "median_kwh": 96.43,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 22
+  },
+  "2:1:4": {
+    "mean_kwh": 96.32,
+    "median_kwh": 96.75,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 22
+  },
+  "2:1:5": {
+    "mean_kwh": 98.19,
+    "median_kwh": 97.86,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 22
+  },
+  "2:1:6": {
+    "mean_kwh": 96.83,
+    "median_kwh": 96.8,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 22
+  },
+  "2:1:7": {
+    "mean_kwh": 96.05,
+    "median_kwh": 96.25,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 22
+  },
+  "2:1:8": {
+    "mean_kwh": 98.18,
+    "median_kwh": 98.23,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 22
+  },
+  "2:1:9": {
+    "mean_kwh": 123.92,
+    "median_kwh": 122.31,
+    "std_kwh": 26.43,
+    "iqr_kwh": 46.26,
+    "sample_count": 22
+  },
+  "2:1:10": {
+    "mean_kwh": 132.82,
+    "median_kwh": 130.62,
+    "std_kwh": 33.35,
+    "iqr_kwh": 64.65,
+    "sample_count": 22
+  },
+  "2:1:11": {
+    "mean_kwh": 139.87,
+    "median_kwh": 137.44,
+    "std_kwh": 38.86,
+    "iqr_kwh": 73.66,
+    "sample_count": 22
+  },
+  "2:1:12": {
+    "mean_kwh": 144.99,
+    "median_kwh": 140.15,
+    "std_kwh": 41.2,
+    "iqr_kwh": 78.17,
+    "sample_count": 22
+  },
+  "2:1:13": {
+    "mean_kwh": 149.33,
+    "median_kwh": 148.18,
+    "std_kwh": 44.67,
+    "iqr_kwh": 84.41,
+    "sample_count": 22
+  },
+  "2:1:14": {
+    "mean_kwh": 150.64,
+    "median_kwh": 149.62,
+    "std_kwh": 45.5,
+    "iqr_kwh": 87.18,
+    "sample_count": 22
+  },
+  "2:1:15": {
+    "mean_kwh": 150.55,
+    "median_kwh": 149.86,
+    "std_kwh": 45.7,
+    "iqr_kwh": 88.04,
+    "sample_count": 22
+  },
+  "2:1:16": {
+    "mean_kwh": 110.79,
+    "median_kwh": 109.53,
+    "std_kwh": 7.38,
+    "iqr_kwh": 10.87,
+    "sample_count": 22
+  },
+  "2:1:17": {
+    "mean_kwh": 104.17,
+    "median_kwh": 104.03,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 22
+  },
+  "2:1:18": {
+    "mean_kwh": 102.0,
+    "median_kwh": 102.9,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.75,
+    "sample_count": 22
+  },
+  "2:1:19": {
+    "mean_kwh": 99.66,
+    "median_kwh": 99.47,
+    "std_kwh": 6.5,
+    "iqr_kwh": 6.23,
+    "sample_count": 22
+  },
+  "2:1:20": {
+    "mean_kwh": 101.38,
+    "median_kwh": 101.44,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 22
+  },
+  "2:1:21": {
+    "mean_kwh": 102.64,
+    "median_kwh": 102.36,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.1,
+    "sample_count": 22
+  },
+  "2:1:22": {
+    "mean_kwh": 101.87,
+    "median_kwh": 102.17,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 22
+  },
+  "2:1:23": {
+    "mean_kwh": 98.86,
+    "median_kwh": 99.56,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 22
+  },
+  "3:0:0": {
+    "mean_kwh": 83.92,
+    "median_kwh": 83.72,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 52
+  },
+  "3:0:1": {
+    "mean_kwh": 84.38,
+    "median_kwh": 84.35,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 52
+  },
+  "3:0:2": {
+    "mean_kwh": 84.12,
+    "median_kwh": 84.19,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 52
+  },
+  "3:0:3": {
+    "mean_kwh": 84.56,
+    "median_kwh": 84.57,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 52
+  },
+  "3:0:4": {
+    "mean_kwh": 84.58,
+    "median_kwh": 84.63,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 51
+  },
+  "3:0:5": {
+    "mean_kwh": 84.45,
+    "median_kwh": 84.38,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 51
+  },
+  "3:0:6": {
+    "mean_kwh": 84.32,
+    "median_kwh": 84.14,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 51
+  },
+  "3:0:7": {
+    "mean_kwh": 84.82,
+    "median_kwh": 85.1,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 51
+  },
+  "3:0:8": {
+    "mean_kwh": 162.09,
+    "median_kwh": 161.81,
+    "std_kwh": 8.92,
+    "iqr_kwh": 6.71,
+    "sample_count": 51
+  },
+  "3:0:9": {
+    "mean_kwh": 188.49,
+    "median_kwh": 188.5,
+    "std_kwh": 10.37,
+    "iqr_kwh": 8.66,
+    "sample_count": 51
+  },
+  "3:0:10": {
+    "mean_kwh": 209.93,
+    "median_kwh": 209.65,
+    "std_kwh": 11.55,
+    "iqr_kwh": 9.24,
+    "sample_count": 51
+  },
+  "3:0:11": {
+    "mean_kwh": 231.39,
+    "median_kwh": 231.48,
+    "std_kwh": 12.73,
+    "iqr_kwh": 10.78,
+    "sample_count": 51
+  },
+  "3:0:12": {
+    "mean_kwh": 248.88,
+    "median_kwh": 248.85,
+    "std_kwh": 13.69,
+    "iqr_kwh": 10.61,
+    "sample_count": 51
+  },
+  "3:0:13": {
+    "mean_kwh": 262.11,
+    "median_kwh": 262.22,
+    "std_kwh": 14.42,
+    "iqr_kwh": 11.84,
+    "sample_count": 51
+  },
+  "3:0:14": {
+    "mean_kwh": 262.55,
+    "median_kwh": 262.6,
+    "std_kwh": 14.44,
+    "iqr_kwh": 8.49,
+    "sample_count": 51
+  },
+  "3:0:15": {
+    "mean_kwh": 255.0,
+    "median_kwh": 253.88,
+    "std_kwh": 14.02,
+    "iqr_kwh": 10.53,
+    "sample_count": 51
+  },
+  "3:0:16": {
+    "mean_kwh": 242.38,
+    "median_kwh": 242.22,
+    "std_kwh": 13.33,
+    "iqr_kwh": 10.94,
+    "sample_count": 51
+  },
+  "3:0:17": {
+    "mean_kwh": 223.05,
+    "median_kwh": 222.41,
+    "std_kwh": 12.27,
+    "iqr_kwh": 5.91,
+    "sample_count": 51
+  },
+  "3:0:18": {
+    "mean_kwh": 199.26,
+    "median_kwh": 199.47,
+    "std_kwh": 10.96,
+    "iqr_kwh": 9.34,
+    "sample_count": 52
+  },
+  "3:0:19": {
+    "mean_kwh": 102.83,
+    "median_kwh": 102.65,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 52
+  },
+  "3:0:20": {
+    "mean_kwh": 87.82,
+    "median_kwh": 87.9,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 52
+  },
+  "3:0:21": {
+    "mean_kwh": 85.35,
+    "median_kwh": 84.67,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 52
+  },
+  "3:0:22": {
+    "mean_kwh": 84.53,
+    "median_kwh": 84.84,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 52
+  },
+  "3:0:23": {
+    "mean_kwh": 84.41,
+    "median_kwh": 84.45,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 52
+  },
+  "3:1:0": {
+    "mean_kwh": 84.44,
+    "median_kwh": 84.47,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 22
+  },
+  "3:1:1": {
+    "mean_kwh": 83.33,
+    "median_kwh": 83.6,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 22
+  },
+  "3:1:2": {
+    "mean_kwh": 84.22,
+    "median_kwh": 84.56,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 22
+  },
+  "3:1:3": {
+    "mean_kwh": 83.72,
+    "median_kwh": 84.06,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 22
+  },
+  "3:1:4": {
+    "mean_kwh": 84.87,
+    "median_kwh": 85.25,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 22
+  },
+  "3:1:5": {
+    "mean_kwh": 84.58,
+    "median_kwh": 84.53,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 22
+  },
+  "3:1:6": {
+    "mean_kwh": 85.19,
+    "median_kwh": 85.04,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 22
+  },
+  "3:1:7": {
+    "mean_kwh": 84.5,
+    "median_kwh": 84.79,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 22
+  },
+  "3:1:8": {
+    "mean_kwh": 84.83,
+    "median_kwh": 84.58,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 22
+  },
+  "3:1:9": {
+    "mean_kwh": 86.37,
+    "median_kwh": 86.87,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 22
+  },
+  "3:1:10": {
+    "mean_kwh": 88.24,
+    "median_kwh": 88.36,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 22
+  },
+  "3:1:11": {
+    "mean_kwh": 90.44,
+    "median_kwh": 90.84,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 22
+  },
+  "3:1:12": {
+    "mean_kwh": 91.5,
+    "median_kwh": 92.19,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.34,
+    "sample_count": 22
+  },
+  "3:1:13": {
+    "mean_kwh": 93.11,
+    "median_kwh": 93.08,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 22
+  },
+  "3:1:14": {
+    "mean_kwh": 94.24,
+    "median_kwh": 94.0,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 22
+  },
+  "3:1:15": {
+    "mean_kwh": 93.65,
+    "median_kwh": 93.57,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 22
+  },
+  "3:1:16": {
+    "mean_kwh": 91.4,
+    "median_kwh": 90.63,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 22
+  },
+  "3:1:17": {
+    "mean_kwh": 92.51,
+    "median_kwh": 91.97,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 22
+  },
+  "3:1:18": {
+    "mean_kwh": 88.09,
+    "median_kwh": 88.32,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 22
+  },
+  "3:1:19": {
+    "mean_kwh": 87.85,
+    "median_kwh": 87.63,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 22
+  },
+  "3:1:20": {
+    "mean_kwh": 85.92,
+    "median_kwh": 86.3,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 22
+  },
+  "3:1:21": {
+    "mean_kwh": 85.31,
+    "median_kwh": 84.62,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 22
+  },
+  "3:1:22": {
+    "mean_kwh": 84.89,
+    "median_kwh": 84.74,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 22
+  },
+  "3:1:23": {
+    "mean_kwh": 84.55,
+    "median_kwh": 84.16,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 22
+  },
+  "4:0:0": {
+    "mean_kwh": 59.47,
+    "median_kwh": 60.09,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 52
+  },
+  "4:0:1": {
+    "mean_kwh": 59.83,
+    "median_kwh": 59.97,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 52
+  },
+  "4:0:2": {
+    "mean_kwh": 59.67,
+    "median_kwh": 59.69,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 52
+  },
+  "4:0:3": {
+    "mean_kwh": 60.01,
+    "median_kwh": 60.31,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 52
+  },
+  "4:0:4": {
+    "mean_kwh": 59.81,
+    "median_kwh": 59.68,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 51
+  },
+  "4:0:5": {
+    "mean_kwh": 59.48,
+    "median_kwh": 59.52,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 51
+  },
+  "4:0:6": {
+    "mean_kwh": 59.55,
+    "median_kwh": 59.68,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 51
+  },
+  "4:0:7": {
+    "mean_kwh": 91.09,
+    "median_kwh": 90.8,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 51
+  },
+  "4:0:8": {
+    "mean_kwh": 100.6,
+    "median_kwh": 100.7,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 51
+  },
+  "4:0:9": {
+    "mean_kwh": 110.79,
+    "median_kwh": 110.37,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.34,
+    "sample_count": 51
+  },
+  "4:0:10": {
+    "mean_kwh": 122.27,
+    "median_kwh": 121.75,
+    "std_kwh": 6.72,
+    "iqr_kwh": 5.0,
+    "sample_count": 51
+  },
+  "4:0:11": {
+    "mean_kwh": 133.9,
+    "median_kwh": 133.28,
+    "std_kwh": 7.36,
+    "iqr_kwh": 6.2,
+    "sample_count": 51
+  },
+  "4:0:12": {
+    "mean_kwh": 144.71,
+    "median_kwh": 144.96,
+    "std_kwh": 7.96,
+    "iqr_kwh": 8.12,
+    "sample_count": 51
+  },
+  "4:0:13": {
+    "mean_kwh": 153.26,
+    "median_kwh": 152.7,
+    "std_kwh": 8.43,
+    "iqr_kwh": 6.76,
+    "sample_count": 51
+  },
+  "4:0:14": {
+    "mean_kwh": 159.09,
+    "median_kwh": 158.91,
+    "std_kwh": 8.75,
+    "iqr_kwh": 6.1,
+    "sample_count": 51
+  },
+  "4:0:15": {
+    "mean_kwh": 161.87,
+    "median_kwh": 160.8,
+    "std_kwh": 8.9,
+    "iqr_kwh": 7.47,
+    "sample_count": 51
+  },
+  "4:0:16": {
+    "mean_kwh": 158.08,
+    "median_kwh": 158.56,
+    "std_kwh": 8.69,
+    "iqr_kwh": 8.41,
+    "sample_count": 51
+  },
+  "4:0:17": {
+    "mean_kwh": 150.39,
+    "median_kwh": 149.05,
+    "std_kwh": 8.27,
+    "iqr_kwh": 7.76,
+    "sample_count": 51
+  },
+  "4:0:18": {
+    "mean_kwh": 141.64,
+    "median_kwh": 141.41,
+    "std_kwh": 7.79,
+    "iqr_kwh": 8.0,
+    "sample_count": 52
+  },
+  "4:0:19": {
+    "mean_kwh": 129.7,
+    "median_kwh": 129.98,
+    "std_kwh": 7.13,
+    "iqr_kwh": 5.99,
+    "sample_count": 52
+  },
+  "4:0:20": {
+    "mean_kwh": 118.57,
+    "median_kwh": 117.64,
+    "std_kwh": 6.52,
+    "iqr_kwh": 5.0,
+    "sample_count": 52
+  },
+  "4:0:21": {
+    "mean_kwh": 108.93,
+    "median_kwh": 109.2,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 52
+  },
+  "4:0:22": {
+    "mean_kwh": 66.21,
+    "median_kwh": 66.34,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 52
+  },
+  "4:0:23": {
+    "mean_kwh": 60.42,
+    "median_kwh": 60.27,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 52
+  },
+  "4:1:0": {
+    "mean_kwh": 59.74,
+    "median_kwh": 59.13,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 22
+  },
+  "4:1:1": {
+    "mean_kwh": 60.65,
+    "median_kwh": 60.53,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 22
+  },
+  "4:1:2": {
+    "mean_kwh": 59.37,
+    "median_kwh": 59.55,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 22
+  },
+  "4:1:3": {
+    "mean_kwh": 60.11,
+    "median_kwh": 59.89,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 22
+  },
+  "4:1:4": {
+    "mean_kwh": 59.93,
+    "median_kwh": 60.15,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 22
+  },
+  "4:1:5": {
+    "mean_kwh": 60.09,
+    "median_kwh": 60.46,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 22
+  },
+  "4:1:6": {
+    "mean_kwh": 58.79,
+    "median_kwh": 59.05,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 22
+  },
+  "4:1:7": {
+    "mean_kwh": 59.13,
+    "median_kwh": 58.93,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 22
+  },
+  "4:1:8": {
+    "mean_kwh": 81.39,
+    "median_kwh": 81.84,
+    "std_kwh": 20.37,
+    "iqr_kwh": 40.46,
+    "sample_count": 22
+  },
+  "4:1:9": {
+    "mean_kwh": 89.16,
+    "median_kwh": 88.57,
+    "std_kwh": 28.62,
+    "iqr_kwh": 53.19,
+    "sample_count": 22
+  },
+  "4:1:10": {
+    "mean_kwh": 125.85,
+    "median_kwh": 125.1,
+    "std_kwh": 6.92,
+    "iqr_kwh": 7.4,
+    "sample_count": 22
+  },
+  "4:1:11": {
+    "mean_kwh": 140.78,
+    "median_kwh": 139.58,
+    "std_kwh": 7.74,
+    "iqr_kwh": 7.97,
+    "sample_count": 22
+  },
+  "4:1:12": {
+    "mean_kwh": 147.33,
+    "median_kwh": 147.34,
+    "std_kwh": 8.1,
+    "iqr_kwh": 5.0,
+    "sample_count": 22
+  },
+  "4:1:13": {
+    "mean_kwh": 157.48,
+    "median_kwh": 156.91,
+    "std_kwh": 8.66,
+    "iqr_kwh": 7.81,
+    "sample_count": 22
+  },
+  "4:1:14": {
+    "mean_kwh": 161.96,
+    "median_kwh": 162.12,
+    "std_kwh": 8.91,
+    "iqr_kwh": 8.88,
+    "sample_count": 22
+  },
+  "4:1:15": {
+    "mean_kwh": 160.21,
+    "median_kwh": 160.01,
+    "std_kwh": 8.81,
+    "iqr_kwh": 5.0,
+    "sample_count": 22
+  },
+  "4:1:16": {
+    "mean_kwh": 153.49,
+    "median_kwh": 153.3,
+    "std_kwh": 8.44,
+    "iqr_kwh": 8.28,
+    "sample_count": 22
+  },
+  "4:1:17": {
+    "mean_kwh": 145.25,
+    "median_kwh": 145.85,
+    "std_kwh": 7.99,
+    "iqr_kwh": 5.0,
+    "sample_count": 22
+  },
+  "4:1:18": {
+    "mean_kwh": 105.37,
+    "median_kwh": 104.05,
+    "std_kwh": 30.83,
+    "iqr_kwh": 56.23,
+    "sample_count": 22
+  },
+  "4:1:19": {
+    "mean_kwh": 94.31,
+    "median_kwh": 92.71,
+    "std_kwh": 30.22,
+    "iqr_kwh": 59.71,
+    "sample_count": 22
+  },
+  "4:1:20": {
+    "mean_kwh": 65.85,
+    "median_kwh": 64.66,
+    "std_kwh": 6.5,
+    "iqr_kwh": 7.7,
+    "sample_count": 22
+  },
+  "4:1:21": {
+    "mean_kwh": 60.55,
+    "median_kwh": 60.8,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 22
+  },
+  "4:1:22": {
+    "mean_kwh": 59.68,
+    "median_kwh": 59.17,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 22
+  },
+  "4:1:23": {
+    "mean_kwh": 59.8,
+    "median_kwh": 59.77,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 22
+  },
+  "5:0:0": {
+    "mean_kwh": 106.07,
+    "median_kwh": 106.01,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 52
+  },
+  "5:0:1": {
+    "mean_kwh": 97.03,
+    "median_kwh": 96.97,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 52
+  },
+  "5:0:2": {
+    "mean_kwh": 95.58,
+    "median_kwh": 95.69,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 52
+  },
+  "5:0:3": {
+    "mean_kwh": 95.5,
+    "median_kwh": 95.14,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 52
+  },
+  "5:0:4": {
+    "mean_kwh": 95.9,
+    "median_kwh": 96.04,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 51
+  },
+  "5:0:5": {
+    "mean_kwh": 95.42,
+    "median_kwh": 95.3,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 51
+  },
+  "5:0:6": {
+    "mean_kwh": 95.12,
+    "median_kwh": 95.16,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 51
+  },
+  "5:0:7": {
+    "mean_kwh": 149.77,
+    "median_kwh": 149.65,
+    "std_kwh": 8.24,
+    "iqr_kwh": 5.0,
+    "sample_count": 51
+  },
+  "5:0:8": {
+    "mean_kwh": 157.45,
+    "median_kwh": 157.07,
+    "std_kwh": 8.66,
+    "iqr_kwh": 6.3,
+    "sample_count": 51
+  },
+  "5:0:9": {
+    "mean_kwh": 161.46,
+    "median_kwh": 161.61,
+    "std_kwh": 8.88,
+    "iqr_kwh": 8.05,
+    "sample_count": 51
+  },
+  "5:0:10": {
+    "mean_kwh": 124.16,
+    "median_kwh": 123.95,
+    "std_kwh": 6.83,
+    "iqr_kwh": 5.31,
+    "sample_count": 51
+  },
+  "5:0:11": {
+    "mean_kwh": 120.88,
+    "median_kwh": 120.31,
+    "std_kwh": 6.65,
+    "iqr_kwh": 5.01,
+    "sample_count": 51
+  },
+  "5:0:12": {
+    "mean_kwh": 123.76,
+    "median_kwh": 123.68,
+    "std_kwh": 6.81,
+    "iqr_kwh": 8.55,
+    "sample_count": 51
+  },
+  "5:0:13": {
+    "mean_kwh": 125.52,
+    "median_kwh": 125.62,
+    "std_kwh": 6.9,
+    "iqr_kwh": 6.07,
+    "sample_count": 51
+  },
+  "5:0:14": {
+    "mean_kwh": 125.16,
+    "median_kwh": 125.16,
+    "std_kwh": 6.88,
+    "iqr_kwh": 6.2,
+    "sample_count": 51
+  },
+  "5:0:15": {
+    "mean_kwh": 124.72,
+    "median_kwh": 124.9,
+    "std_kwh": 6.86,
+    "iqr_kwh": 5.06,
+    "sample_count": 51
+  },
+  "5:0:16": {
+    "mean_kwh": 123.85,
+    "median_kwh": 124.04,
+    "std_kwh": 6.81,
+    "iqr_kwh": 5.08,
+    "sample_count": 51
+  },
+  "5:0:17": {
+    "mean_kwh": 110.05,
+    "median_kwh": 109.97,
+    "std_kwh": 6.5,
+    "iqr_kwh": 7.03,
+    "sample_count": 51
+  },
+  "5:0:18": {
+    "mean_kwh": 172.4,
+    "median_kwh": 172.42,
+    "std_kwh": 9.48,
+    "iqr_kwh": 7.33,
+    "sample_count": 52
+  },
+  "5:0:19": {
+    "mean_kwh": 178.63,
+    "median_kwh": 178.67,
+    "std_kwh": 9.82,
+    "iqr_kwh": 7.55,
+    "sample_count": 52
+  },
+  "5:0:20": {
+    "mean_kwh": 176.93,
+    "median_kwh": 176.6,
+    "std_kwh": 9.73,
+    "iqr_kwh": 8.2,
+    "sample_count": 52
+  },
+  "5:0:21": {
+    "mean_kwh": 175.6,
+    "median_kwh": 175.51,
+    "std_kwh": 9.66,
+    "iqr_kwh": 5.92,
+    "sample_count": 52
+  },
+  "5:0:22": {
+    "mean_kwh": 173.86,
+    "median_kwh": 173.82,
+    "std_kwh": 9.56,
+    "iqr_kwh": 5.28,
+    "sample_count": 52
+  },
+  "5:0:23": {
+    "mean_kwh": 174.09,
+    "median_kwh": 174.2,
+    "std_kwh": 9.58,
+    "iqr_kwh": 6.92,
+    "sample_count": 52
+  },
+  "5:1:0": {
+    "mean_kwh": 106.35,
+    "median_kwh": 106.35,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 22
+  },
+  "5:1:1": {
+    "mean_kwh": 97.41,
+    "median_kwh": 97.62,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 22
+  },
+  "5:1:2": {
+    "mean_kwh": 94.84,
+    "median_kwh": 95.28,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 22
+  },
+  "5:1:3": {
+    "mean_kwh": 95.68,
+    "median_kwh": 95.11,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 22
+  },
+  "5:1:4": {
+    "mean_kwh": 95.09,
+    "median_kwh": 94.9,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 22
+  },
+  "5:1:5": {
+    "mean_kwh": 95.83,
+    "median_kwh": 96.0,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 22
+  },
+  "5:1:6": {
+    "mean_kwh": 95.47,
+    "median_kwh": 95.02,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.0,
+    "sample_count": 22
+  },
+  "5:1:7": {
+    "mean_kwh": 142.29,
+    "median_kwh": 141.79,
+    "std_kwh": 7.83,
+    "iqr_kwh": 5.0,
+    "sample_count": 22
+  },
+  "5:1:8": {
+    "mean_kwh": 150.9,
+    "median_kwh": 151.07,
+    "std_kwh": 8.3,
+    "iqr_kwh": 7.4,
+    "sample_count": 22
+  },
+  "5:1:9": {
+    "mean_kwh": 154.86,
+    "median_kwh": 154.09,
+    "std_kwh": 8.52,
+    "iqr_kwh": 7.01,
+    "sample_count": 22
+  },
+  "5:1:10": {
+    "mean_kwh": 150.85,
+    "median_kwh": 151.65,
+    "std_kwh": 8.3,
+    "iqr_kwh": 5.0,
+    "sample_count": 22
+  },
+  "5:1:11": {
+    "mean_kwh": 152.18,
+    "median_kwh": 153.7,
+    "std_kwh": 8.37,
+    "iqr_kwh": 8.11,
+    "sample_count": 22
+  },
+  "5:1:12": {
+    "mean_kwh": 153.81,
+    "median_kwh": 152.18,
+    "std_kwh": 8.46,
+    "iqr_kwh": 7.02,
+    "sample_count": 22
+  },
+  "5:1:13": {
+    "mean_kwh": 158.2,
+    "median_kwh": 158.42,
+    "std_kwh": 8.7,
+    "iqr_kwh": 9.99,
+    "sample_count": 22
+  },
+  "5:1:14": {
+    "mean_kwh": 159.47,
+    "median_kwh": 158.81,
+    "std_kwh": 8.77,
+    "iqr_kwh": 5.51,
+    "sample_count": 22
+  },
+  "5:1:15": {
+    "mean_kwh": 159.08,
+    "median_kwh": 159.87,
+    "std_kwh": 8.75,
+    "iqr_kwh": 5.28,
+    "sample_count": 22
+  },
+  "5:1:16": {
+    "mean_kwh": 156.87,
+    "median_kwh": 156.72,
+    "std_kwh": 8.63,
+    "iqr_kwh": 5.66,
+    "sample_count": 22
+  },
+  "5:1:17": {
+    "mean_kwh": 112.87,
+    "median_kwh": 111.86,
+    "std_kwh": 6.5,
+    "iqr_kwh": 5.5,
+    "sample_count": 22
+  },
+  "5:1:18": {
+    "mean_kwh": 173.75,
+    "median_kwh": 172.38,
+    "std_kwh": 9.56,
+    "iqr_kwh": 12.63,
+    "sample_count": 22
+  },
+  "5:1:19": {
+    "mean_kwh": 179.83,
+    "median_kwh": 178.64,
+    "std_kwh": 9.89,
+    "iqr_kwh": 6.37,
+    "sample_count": 22
+  },
+  "5:1:20": {
+    "mean_kwh": 174.98,
+    "median_kwh": 175.7,
+    "std_kwh": 9.62,
+    "iqr_kwh": 7.2,
+    "sample_count": 22
+  },
+  "5:1:21": {
+    "mean_kwh": 174.76,
+    "median_kwh": 175.08,
+    "std_kwh": 9.61,
+    "iqr_kwh": 5.0,
+    "sample_count": 22
+  },
+  "5:1:22": {
+    "mean_kwh": 174.37,
+    "median_kwh": 174.59,
+    "std_kwh": 9.59,
+    "iqr_kwh": 6.31,
+    "sample_count": 22
+  },
+  "5:1:23": {
+    "mean_kwh": 172.63,
+    "median_kwh": 172.81,
+    "std_kwh": 9.49,
+    "iqr_kwh": 5.51,
+    "sample_count": 22
+  }
+}

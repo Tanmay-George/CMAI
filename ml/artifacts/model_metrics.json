@@ -1,0 +1,138 @@
+{
+  "model_name": "RandomForestRegressor",
+  "split_method": "chronological_holdout_80_20",
+  "dataset_disclosure": "Synthetic 5-building hourly campus dataset (90 days, seeded & reproducible) \u2014 NOT live meter data.",
+  "reference_benchmarks": "Schema aligned with ASHRAE Great Energy Predictor III & Building Data Genome Project 2.",
+  "trained_at": "2026-12-16T17:58:23.521962Z",
+  "train_period_end": "2026-11-30T04:00:00Z",
+  "train_samples": 7970,
+  "test_samples": 1984,
+  "overall": {
+    "mae_kwh": 3.33,
+    "rmse_kwh": 5.18,
+    "r2": 0.9902,
+    "residual_std_kwh": 5.17
+  },
+  "per_building": [
+    {
+      "building_id": 1,
+      "building_name": "Academic Block",
+      "samples": 396,
+      "mae_kwh": 3.19,
+      "rmse_kwh": 4.36,
+      "r2": 0.9929
+    },
+    {
+      "building_id": 2,
+      "building_name": "CS Block",
+      "samples": 395,
+      "mae_kwh": 3.74,
+      "rmse_kwh": 7.61,
+      "r2": 0.9786
+    },
+    {
+      "building_id": 3,
+      "building_name": "Engineering Lab",
+      "samples": 397,
+      "mae_kwh": 3.47,
+      "rmse_kwh": 4.99,
+      "r2": 0.9948
+    },
+    {
+      "building_id": 4,
+      "building_name": "Library",
+      "samples": 398,
+      "mae_kwh": 3.15,
+      "rmse_kwh": 4.04,
+      "r2": 0.9888
+    },
+    {
+      "building_id": 5,
+      "building_name": "Hostel",
+      "samples": 398,
+      "mae_kwh": 3.1,
+      "rmse_kwh": 4.04,
+      "r2": 0.9825
+    }
+  ],
+  "feature_importances": [
+    {
+      "feature": "lag_168h",
+      "importance": 0.9897
+    },
+    {
+      "feature": "lag_1h",
+      "importance": 0.0024
+    },
+    {
+      "feature": "temperature_c",
+      "importance": 0.0019
+    },
+    {
+      "feature": "lag_24h",
+      "importance": 0.0019
+    },
+    {
+      "feature": "rolling_mean_24h",
+      "importance": 0.0012
+    },
+    {
+      "feature": "hour_cos",
+      "importance": 0.0006
+    },
+    {
+      "feature": "hour",
+      "importance": 0.0005
+    },
+    {
+      "feature": "building_type_code",
+      "importance": 0.0004
+    },
+    {
+      "feature": "hour_sin",
+      "importance": 0.0004
+    },
+    {
+      "feature": "building_id",
+      "importance": 0.0003
+    },
+    {
+      "feature": "day_of_week",
+      "importance": 0.0002
+    },
+    {
+      "feature": "dow_sin",
+      "importance": 0.0002
+    },
+    {
+      "feature": "dow_cos",
+      "importance": 0.0001
+    },
+    {
+      "feature": "is_scheduled_open",
+      "importance": 0.0001
+    },
+    {
+      "feature": "is_weekend",
+      "importance": 0.0
+    }
+  ],
+  "anomaly_evaluation": {
+    "z_threshold": 2.5,
+    "injected_scenarios_in_holdout": 11,
+    "true_positives": 11,
+    "false_negatives": 0,
+    "false_positives_on_holdout": 0,
+    "normal_peak_false_positives": 0,
+    "normal_holdout_samples": 1984,
+    "precision": 1.0,
+    "recall": 1.0,
+    "fpr_percent": 0.0
+  },
+  "training_duration_ms": 18943.7,
+  "limitations": [
+    "Trained on synthetic hourly data simulating typical university schedules and mild Bengaluru weather.",
+    "Sudden unscheduled events (exams, maintenance shutdowns) require operator confirmation.",
+    "Predictions estimate expected usage; anomalies represent deviations, not confirmed hardware faults."
+  ]
+}

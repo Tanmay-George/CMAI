@@ -1,0 +1,121 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  --bg-void: #030b18;
+  --bg-card: rgba(7, 22, 42, 0.72);
+  --cyan-glow: rgba(34, 211, 238, 0.35);
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  background: radial-gradient(circle at 50% 25%, #071b36 0%, #030b18 60%, #02060f 100%);
+}
+
+/* Subtle architectural blueprint grid overlay */
+.cyber-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(34, 211, 238, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(34, 211, 238, 0.04) 1px, transparent 1px);
+  background-size: 42px 42px;
+}
+
+/* Corner-bracketed holographic HUD card matching the Digital Twin reference */
+.hud-card {
+  position: relative;
+  background: linear-gradient(155deg, rgba(10, 31, 58, 0.78) 0%, rgba(5, 16, 32, 0.86) 100%);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(56, 189, 248, 0.22);
+  box-shadow:
+    0 12px 32px rgba(0, 0, 0, 0.45),
+    inset 0 1px 0 rgba(125, 211, 252, 0.14),
+    0 0 24px rgba(14, 165, 233, 0.09);
+}
+
+.hud-card::before,
+.hud-card::after {
+  content: '';
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  pointer-events: none;
+  border-color: #38bdf8;
+}
+
+.hud-card::before {
+  top: -1px;
+  left: -1px;
+  border-top: 2px solid #22d3ee;
+  border-left: 2px solid #22d3ee;
+  border-top-left-radius: 10px;
+}
+
+.hud-card::after {
+  bottom: -1px;
+  right: -1px;
+  border-bottom: 2px solid #22d3ee;
+  border-right: 2px solid #22d3ee;
+  border-bottom-right-radius: 10px;
+}
+
+.hud-card-strong {
+  border-color: rgba(34, 211, 238, 0.42);
+  box-shadow:
+    0 0 0 1px rgba(34, 211, 238, 0.15),
+    0 14px 36px rgba(0, 0, 0, 0.5),
+    0 0 32px rgba(34, 211, 238, 0.14);
+}
+
+.twin-vignette {
+  mask-image: radial-gradient(ellipse 90% 88% at 50% 50%, black 60%, transparent 100%);
+  -webkit-mask-image: radial-gradient(ellipse 90% 88% at 50% 50%, black 60%, transparent 100%);
+}
+
+@keyframes pulseRing {
+  0% {
+    transform: translate(-50%, -50%) scale(0.7);
+    opacity: 0.9;
+  }
+  70% {
+    transform: translate(-50%, -50%) scale(2.1);
+    opacity: 0;
+  }
+  100% {
+    transform: translate(-50%, -50%) scale(2.1);
+    opacity: 0;
+  }
+}
+
+.pin-pulse {
+  animation: pulseRing 2.4s cubic-bezier(0.215, 0.61, 0.355, 1) infinite;
+}
+
+/* Clean dark scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(3, 11, 24, 0.7);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(34, 211, 238, 0.25);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(34, 211, 238, 0.45);
+}
+
+/* Custom glowing ticker */
+@keyframes scanline {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(100%); }
+}
+.header-scan {
+  animation: scanline 7s linear infinite;
+}

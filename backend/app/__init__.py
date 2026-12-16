@@ -1,0 +1,1 @@
+"""CampusMind AI Backend Package."""
