@@ -8,7 +8,7 @@ This repository is engineered to push directly to GitHub and deploy cleanly on *
 cd campusmind-ai
 git init
 git add .
-git commit -m "Initial CampusMind AI release (ready for Infriqa)"
+git commit -m "Initial CampusMind AI release"
 git branch -M main
 git remote add origin https://github.com/<your-username>/campusmind-ai.git
 git push -u origin main
